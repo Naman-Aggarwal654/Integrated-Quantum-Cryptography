@@ -112,7 +112,6 @@ The project uses Qiskit Aer for ideal quantum circuit simulation and includes se
 
 - **Source code:** `src/`
 - **Project report:** `report/`
-- **Presentation:** `presentation/`
 - **Simulation results:** `results/`
 
 ## Research Reference
