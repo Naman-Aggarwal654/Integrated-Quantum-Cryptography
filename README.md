@@ -104,6 +104,27 @@ The project uses Qiskit Aer for ideal quantum circuit simulation and includes se
 
 **Note:** The implementation contains simplified simulation components. The project report documents the assumptions, implementation scope and limitations. The simulation results should not be interpreted as a formal proof of protocol security.
 
+## Simulation Results
+
+The selected protocol mechanisms were evaluated using Qiskit AerSimulator with a four-bit message length and 8,192 measurement shots per circuit.
+
+| Metric | Recorded Result |
+|---|---|
+| Service provider message | `0101` |
+| Message recovered at smart meter | `0101` |
+| Smart meter message | `1010` |
+| Message recovered at service provider | `1010` |
+| Smart meter decoy error rate | 0.00% |
+| Service provider decoy error rate | 0.00% |
+| Identity authentication match rates | 100% in both subsets |
+| Message authentication checks | Passed in both directions |
+| Calculated Cabello efficiency | 94.12% |
+| Simulated protocol outcome | Successful |
+
+A separate BB84-style intercept-and-resend simulation recorded a 0% error rate without interference and a 24.95% error rate with the simulated attack.
+
+These results illustrate the behavior of selected mechanisms under ideal simulation conditions. The decoy verification is simulated separately from the communication sequence, and the bidirectional decoding includes simplified components. The standalone BB84 experiment is not an attack simulation of the complete BDT protocol. The results are not a formal proof of security or validation on real quantum hardware.
+
 ## Project Materials
 
 - **Source code:** `src/`
