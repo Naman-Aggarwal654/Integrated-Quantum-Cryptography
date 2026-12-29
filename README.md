@@ -33,8 +33,6 @@ Integrated-Quantum-Cryptography/
 │
 ├── report/
 │
-├── presentation/
-│
 ├── results/
 │
 ├── README.md
@@ -60,8 +58,6 @@ Integrated-Quantum-Cryptography/
 git clone https://github.com/Naman-Aggarwal654/Integrated-Quantum-Cryptography.git
 cd Integrated-Quantum-Cryptography
 ```
-
-Replace `YOUR_REPOSITORY_URL` with the URL of this GitHub repository.
 
 ### 2. Create a virtual environment
 
