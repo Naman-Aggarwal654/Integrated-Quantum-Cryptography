@@ -125,6 +125,10 @@ A separate BB84-style intercept-and-resend simulation recorded a 0% error rate w
 
 These results illustrate the behavior of selected mechanisms under ideal simulation conditions. The decoy verification is simulated separately from the communication sequence, and the bidirectional decoding includes simplified components. The standalone BB84 experiment is not an attack simulation of the complete BDT protocol. The results are not a formal proof of security or validation on real quantum hardware.
 
+### Output Files
+
+The `results/` directory contains saved simulation results included in this repository. Running the notebook generates additional circuit figures, plots, and CSV files in an `out/` directory relative to the notebook's working directory. The directory is created automatically during execution.
+
 ## Project Materials
 
 - **Source code:** `src/`
